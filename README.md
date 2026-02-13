@@ -115,6 +115,47 @@ The architecture follows real-world production best practices including:
 
 
 ---
+## 🏗️ Architecture Diagram
+![Architecture](architecture-diagram/
+
+<img width="686" height="753" alt="Screenshot 2026-02-13 095526" src="https://github.com/user-attachments/assets/b3d650f4-f8fb-4093-b1b9-c0f063ba0f1d" />
+
+)
+
+## ⚖️ Load Balancer Setup
+![ALB](screenshots/
+
+<img width="1868" height="881" alt="Screenshot (149)" src="https://github.com/user-attachments/assets/9b1c534b-6103-4c9c-81ff-8c6d32880248" />
+
+)
+
+## 🌐 VPC & Subnet Configuration
+![VPC](screenshots/
+
+<img width="1920" height="869" alt="Screenshot (150)" src="https://github.com/user-attachments/assets/5a7a2cab-410f-4b21-85ba-a4edfb067106" />
+
+)
+
+## 🌎 Route 53 Configuration
+![Route53](screenshots/
+<img width="1872" height="881" alt="Screenshot (151)" src="https://github.com/user-attachments/assets/fad18126-227b-4b0c-9b79-cf3e4c174a74" />
+
+)
+
+## 📈 Auto Scaling Groups
+![ASG](screenshots/
+<img width="1920" height="904" alt="Screenshot (152)" src="https://github.com/user-attachments/assets/688407d9-6aed-4bc8-9e23-e01c38eece16" />
+
+)
+
+## 🎉 Final Application Output
+![Output](screenshots/
+
+<img width="1892" height="969" alt="Screenshot (148)" src="https://github.com/user-attachments/assets/31f3651a-2ee6-442b-a627-bedc9875e120" />
+
+)
+
+---
 
 # 🧹 Resource Cleanup (Cost Optimization)
 
@@ -158,4 +199,6 @@ To avoid ongoing AWS charges, the following resources were removed after testing
 📊 Monitoring & Alert automation  
 
 ---
+
+
 
